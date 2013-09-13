@@ -31,14 +31,14 @@ Assumptions
 2. Start flumotion
 `sudo service flumotion start`
 3. cd into the register directory and run the register in a while loop
-`cd timvideos-streaming/tools/register`
+`cd streaming-system/tools/register`
 `while true; do python register_wrapper.py -g ROOMNAME -m USER:PASSWORD@localhost:7531 -s "SECRET" ; sleep 3 ; done`
 Where ROOMNAME is the room name or event name, USER:PASSWORD is the same as it is in the flumotion config file on the encoder, SECRET is the secret on the website.
 4. Next we make a new  window in tmux and run the watchdog
 Ctrl-B, c for a new window in tmux
 `sudo -s`
 5. cd to the watchdog directory
-`cd timvideos-streaming/tools/watchdog`
+`cd streaming-system/tools/watchdog`
 6. run the watchdog in a while loop
 `while true; do python watchdog_wrapper.py -m USER:PASSWORD@localhost; sleep 1; done`
 Where USER:PASSWORD is the same as in the config file

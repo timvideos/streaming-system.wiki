@@ -12,7 +12,8 @@ Assumption: software and config files are installed for:
 * web site
 * The room (or organization / event) has already been setup on the website
 * There is SSH access to the encoder
-To do all that: InstallApps
+
+To do all that: [[InstallApps]]
 
 
 Operation:

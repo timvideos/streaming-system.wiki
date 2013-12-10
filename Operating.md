@@ -10,12 +10,9 @@ Assumption this collector has worked before.
 
 All of this is on the encoder.
 
-1. Modify file /usr/share/etc/flumotion/managers/default/planet.xml
-Look for &lt;flow name="default"> .
-Under here update &lt;property name="uri">dvswitch://DVSWITCHHOST:2000&lt;/property>
-replacing DVSWITCHHOST with your dvswitch's host name.
-Next look for &lt;component name="fgdp-audio-video" (really we're going to the end of the file.
-Under here update &lt;property name="host">ENCODERHOST&lt;/property> replacing ENCODERHOST with the host name or IP address of your encoder.
+1. Modify file `/usr/share/etc/flumotion/managers/default/planet.xml`
+ - Look for `<flow name="default">` Under here update `<property name="uri">dvswitch://DVSWITCHHOST:2000</property>` replacing _DVSWITCHHOST_ with your dvswitch's host name.
+  - Next look for `<component name="fgdp-audio-video"` Under here update `<property name="host">ENCODERHOST</property>` replacing _ENCODERHOST_ with the host name or IP address of your encoder.
 2. Restart flumotion
 `sudo service flumotion restart`
 

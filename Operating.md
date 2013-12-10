@@ -5,10 +5,18 @@ Following these instructions you'll be able:
 * Register the encoder with the website
 * Start the watchdog on the encoder
 
-## Get the collector running
-Assumption this collector has worked before.
+Assumption: software and config files are installed for:
+* dvswitch (aka mixer)
+* collector - setup: https://github.com/timvideos/streaming-system/blob/master/tools/setup/runall.sh
+* encoder
+* web site
 
-All of this is on the encoder.
+* The room (or organization / event) has already been setup on the website
+* The website has already been setup
+* There is SSH access to the encoder
+
+Operation:
+## Get the collector running
 
 1. Modify file `/usr/share/etc/flumotion/managers/default/planet.xml`
  - Look for `<flow name="default">` Under here update `<property name="uri">dvswitch://DVSWITCHHOST:2000</property>` replacing _DVSWITCHHOST_ with your dvswitch's host name.
@@ -17,11 +25,6 @@ All of this is on the encoder.
 `sudo service flumotion restart`
 
 ## Get the encoder running
-Assumptions
-* The encoder has worked before
-* The room (or organization / event) has already been setup on the website
-* The website has already been setup
-* The is SSH access to the encoder
 
 1. Start tmux, we don't want the stream going down because your local network hiccuped
 `tmux` (`tmux attach` will get you back into an existing session)
@@ -41,7 +44,19 @@ Ctrl-B, c for a new window in tmux
 Where USER:PASSWORD is the same as in the config file
 This script restarts the flumotion service if any of subparts of flumotion go hungry for 30 seconds.
 
-These instructions assume:
-A collector has already been setup and has worked before
-An encoder has already been setup and has worked before
-The website portion has already been setup
+
+More notes:
+Start a virtual env
+install boto
+download the script
+Get Carl's pw.py file credentials (he said he found them, and didn't clear sending them by email...).
+check status "python list_aws_hosts.py"
+start mission "python list_aws_hosts.py start mission"
+get the status of mission (wait a little bit first) "python list_aws_hosts.py status mission"
+If the status says pending, wait longer.
+Once it says running ssh in with your key to the ubuntu user (the status command also gives the IP address based domain name).
+
+The room will be chipy, the user:password and secret are common to the webserver.
+The past commands are in "history" once you ssh in to mission, be sure to run the watch dog as root (it restarts the service, alternatively you can restart the service by hand).
+
+

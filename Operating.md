@@ -10,10 +10,10 @@ Assumption: software and config files are installed for:
 * collector - setup: https://github.com/timvideos/streaming-system/blob/master/tools/setup/runall.sh
 * encoder
 * web site
-
 * The room (or organization / event) has already been setup on the website
-* The website has already been setup
 * There is SSH access to the encoder
+To do all that: InstallApps
+
 
 Operation:
 ## Get the collector running

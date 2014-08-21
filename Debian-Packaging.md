@@ -26,3 +26,11 @@ Grab bag of things which need to be packaged for TimVideos project;
    * Create a package for aps-sids gstreamer1.0 port.
  * Package up dvsource-v4l-other - https://github.com/timvideos/dvsource-v4l2-other
 
+#### DVS-mon
+
+  * has debian/ worked once not sure now.  https://github.com/CarlFK/dvsmon   (easy!)
+
+#### richard
+
+  * django site - https://github.com/willkg/richard
+  * fabric script I use to deploy - https://github.com/CarlFK/richard-deploy

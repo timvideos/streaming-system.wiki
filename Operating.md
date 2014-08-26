@@ -14,7 +14,14 @@ Assumption: software and config files are installed for:
 * There is SSH access to the encoder
 
 To do all that: [[InstallApps]]
+put this in ~/.bashrc
 
+`export ROOMNAME=room338
+export USER=abc
+export PASSWORD=def
+export SECRET=ghi`
+
+Where USER, PASSWORD, SECRET is the same as in the config file
 
 Operation:
 ## Get the collector running
@@ -39,7 +46,6 @@ Ctrl-B, c for a new window in tmux
 * `cd streaming-system/tools/watchdog`
 * `while true; do sudo python watchdog_wrapper.py -m $USER:$PASSWORD@localhost; sleep 1; done`
 
-Where USER:PASSWORD is the same as in the config file
 This script restarts the flumotion service if any of subparts of flumotion go hungry for 30 seconds.
 
 

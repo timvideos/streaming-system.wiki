@@ -19,29 +19,27 @@ To do all that: [[InstallApps]]
 Operation:
 ## Get the collector running
 
-1. Modify file `/usr/share/etc/flumotion/managers/default/planet.xml`
+* Modify file `/usr/share/etc/flumotion/managers/default/planet.xml`
  - Look for `<flow name="default">` Under here update `<property name="uri">dvswitch://DVSWITCHHOST:2000</property>` replacing _DVSWITCHHOST_ with your dvswitch's host name.
   - Next look for `<component name="fgdp-audio-video"` Under here update `<property name="host">ENCODERHOST</property>` replacing _ENCODERHOST_ with the host name or IP address of your encoder.
-2. Restart flumotion
+* Restart flumotion
 `sudo service flumotion restart`
 
 ## Get the encoder running
 
-1. Start tmux, we don't want the stream going down because your local network hiccuped
+* `sudo service flumotion start`
+* run the register and watchdog in a tmux session:
+* Start tmux, we don't want the stream going down because your local network hiccuped
 `tmux` (`tmux attach` will get you back into an existing session)
-2. Start flumotion
-`sudo service flumotion start`
-3. cd into the register directory and run the register in a while loop
-`cd streaming-system/tools/register`
-`while true; do python register_wrapper.py -g ROOMNAME -m USER:PASSWORD@localhost:7531 -s "SECRET" ; sleep 3 ; done`
+* `cd streaming-system/tools/register`
+* `while true; do python register_wrapper.py -g $ROOMNAME -m $USER:$PASSWORD@localhost:7531 -s "SECRET" ; sleep 3 ; done`
 Where ROOMNAME is the room name or event name, USER:PASSWORD is the same as it is in the flumotion config file on the encoder, SECRET is the secret on the website.
-4. Next we make a new  window in tmux and run the watchdog
+* Next we make a new  window in tmux and run the watchdog
 Ctrl-B, c for a new window in tmux
 `sudo -s`
-5. cd to the watchdog directory
-`cd streaming-system/tools/watchdog`
-6. run the watchdog in a while loop
-`while true; do python watchdog_wrapper.py -m USER:PASSWORD@localhost; sleep 1; done`
+* `cd streaming-system/tools/watchdog`
+* run the watchdog in a while loop
+*`while true; do python watchdog_wrapper.py -m USER:PASSWORD@localhost; sleep 1; done`
 Where USER:PASSWORD is the same as in the config file
 This script restarts the flumotion service if any of subparts of flumotion go hungry for 30 seconds.
 

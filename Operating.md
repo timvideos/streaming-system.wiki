@@ -36,9 +36,8 @@ Operation:
 Where ROOMNAME is the room name or event name, USER:PASSWORD is the same as it is in the flumotion config file on the encoder, SECRET is the secret on the website.
 * Next we make a new  window in tmux and run the watchdog
 Ctrl-B, c for a new window in tmux
-`sudo -s`
 * `cd streaming-system/tools/watchdog`
-* `while true; do python watchdog_wrapper.py -m $USER:$PASSWORD@localhost; sleep 1; done`
+* `while true; do sudo python watchdog_wrapper.py -m $USER:$PASSWORD@localhost; sleep 1; done`
 
 Where USER:PASSWORD is the same as in the config file
 This script restarts the flumotion service if any of subparts of flumotion go hungry for 30 seconds.

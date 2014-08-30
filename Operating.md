@@ -16,12 +16,14 @@ Assumption: software and config files are installed for:
 To do all that: [[InstallApps]]
 put this in ~/.bashrc
 
-`export ROOMNAME=room338
+```bash
+export ROOMNAME=room338
 export USER=abc
 export PASSWORD=def
-export SECRET=ghi`
+export SECRET=ghi
+```
 
-Where USER, PASSWORD, SECRET is the same as in the config file
+Where USER, PASSWORD, SECRET is the same as in the planet.xml which comes from config.private.json.
 
 Operation:
 ## Get the collector running

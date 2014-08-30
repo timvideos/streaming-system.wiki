@@ -38,12 +38,10 @@ Operation:
 
 * `sudo service flumotion start`
 * run the register and watchdog in a tmux session:
-* Start tmux, we don't want the stream going down because your local network hiccuped
 `tmux` (`tmux attach` will get you back into an existing session)
 * `cd streaming-system/tools/register`
 * `while true; do python register_wrapper.py -g $ROOMNAME -m $USER:$PASSWORD@localhost:7531 -s "$SECRET" ; sleep 3 ; done`
-Where ROOMNAME is the room name or event name, USER:PASSWORD is the same as it is in the flumotion config file on the encoder, SECRET is the secret on the website.
-* Next we make a new  window in tmux and run the watchdog
+* new tmux session and run the watchdog
 Ctrl-B, c for a new window in tmux
 * `cd streaming-system/tools/watchdog`
 * `while true; do sudo python watchdog_wrapper.py -m $USER:$PASSWORD@localhost; sleep 1; done`

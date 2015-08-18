@@ -9,6 +9,35 @@ Grab bag of things which need to be packaged for TimVideos project;
 
  * Package up mithro's hdl-lint - http://github.com/mithro/hdl-lint
 
+ * Packaging up fx2lib - https://github.com/djmuhlestein/fx2lib
+
+ * Packaging up ixo-usb-jtag - https://github.com/mithro/ixo-usb-jtag - Altera USB Blaster Emulation with a FX2
+
+ * Package xc3sprogs
+
+ * Figure out a way to take the pain out of Xilinx ISE installation
+
+##### HDMI2USB "original" Firmware
+
+ * Figure out how to package firmware.
+
+##### HDMI2USB "misoc" Firmware
+
+ * Package migen + misoc?
+   * https://migen.readthedocs.org/en/latest/introduction.html#installing-migen
+   * https://migen.readthedocs.org/en/latest/simulation.html#vpisetup
+
+ * Package gcc-lm32 port?
+```
+4. Compile and install binutils. Take the latest version from GNU.
+  mkdir build && cd build
+  ../configure --target=lm32-elf
+  make
+  make install
+```
+
+ * Package final firmware stuff
+
 ### "Streaming System" Stuff
 
 #### Flumotion

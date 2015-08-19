@@ -7,7 +7,7 @@ Grab bag of things which need to be packaged for TimVideos project;
    * See https://github.com/timvideos/HDMI2USB/wiki/libFPGALink
    * https://github.com/timvideos/HDMI2USB/blob/master/tools/flash.sh
 
- * Package up mithro's hdl-lint - http://github.com/mithro/hdl-lint
+ * Package up mithro's hdl-pretty - https://github.com/mithro/hdl-pretty
 
  * Packaging up fx2lib - https://github.com/djmuhlestein/fx2lib
 

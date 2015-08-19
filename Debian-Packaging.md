@@ -23,6 +23,8 @@ Grab bag of things which need to be packaged for TimVideos project;
 
 ##### HDMI2USB "misoc" Firmware
 
+ * Script for getting build environment set up - https://github.com/timvideos/HDMI2USB-misoc-firmware/blob/master/scripts/get-env.sh
+
  * Package migen + misoc?
    * https://migen.readthedocs.org/en/latest/introduction.html#installing-migen
    * https://migen.readthedocs.org/en/latest/simulation.html#vpisetup

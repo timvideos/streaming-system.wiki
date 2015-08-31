@@ -30,6 +30,10 @@ Grab bag of things which need to be packaged for TimVideos project;
    * https://migen.readthedocs.org/en/latest/simulation.html#vpisetup
 
  * Package gcc-lm32 port?
+
+* exar-uart-driver
+   * https://github.com/timvideos/HDMI2USB-misoc-firmware/blob/master/scripts/get-env.sh#L110-L119
+
 ```
 4. Compile and install binutils. Take the latest version from GNU.
   mkdir build && cd build

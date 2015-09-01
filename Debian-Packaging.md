@@ -18,6 +18,7 @@ Grab bag of things which need to be packaged for TimVideos project;
  * Figure out a way to take the pain out of Xilinx ISE installation
 
  * exar-uart-driver for the usb-uart on the Digilent Atlys board.
+   * Mithro's attempt at packaging - https://github.com/mithro/exar-uart-driver/blob/master/README.Debian
    * https://github.com/timvideos/HDMI2USB-misoc-firmware/blob/master/scripts/get-env.sh#L110-L119
 
 ##### HDMI2USB "original" Firmware
